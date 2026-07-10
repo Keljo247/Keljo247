@@ -3,8 +3,8 @@
 I am an **Information Technology Student** passionate about bridging the gap between digital code and the physical world. I specialize in building responsive web applications, mobile apps, and smart hardware prototypes.
 
 - 🌍 I'm based in the Philippines
-- 🎓 Studying IT at Samar State University (Current GPA: 1.67)
-- 💻 Check out my full portfolio at [keljo.me](https://keljo.me)
+- 🎓 Studying IT at Samar State University
+- 💻 Check out my full portfolio at [keljo.me](https://www.keljo.me)
 
 ---
 
@@ -29,5 +29,5 @@ I am an **Information Technology Student** passionate about bridging the gap bet
 ---
 
 ### 📬 Connect With Me
-- **Website:** [keljo.me](https://keljo.me)
+- **Website:** [keljo.me](https://www.keljo.me)
 - **Email:** michaeljoe.mara@ssu.edu.ph
