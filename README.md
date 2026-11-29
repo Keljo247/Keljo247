@@ -14,7 +14,7 @@ I am an **Information Technology Student** passionate about bridging the gap bet
 | :--- | :--- |
 | **Frontend** | HTML5, CSS3, JavaScript, React, Tailwind CSS, Framer Motion |
 | **Backend & Database** | Node.js, Express, PHP, MySQL, MongoDB, Firebase |
-| **Mobile** | React Native, Expo, AsyncStorage |
+| **Mobile** | React Native, Expo, AsyncStorage, Android Studio, Kotlin |
 | **Hardware & Tools** | Arduino, C++, Git, GitHub, VS Code, Figma, Vite |
 
 ---
